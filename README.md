@@ -1,8 +1,8 @@
 # Hi, I'm Sumeet 👋
 
-### Software Quality Engineer | QA Automation | SDET
+### Software Quality Analyst | QA Automation | SDET
 
-I'm a Software Quality Engineer with experience in software testing and quality assurance, currently building my expertise in test automation and SDET practices.
+I'm a Software Quality Analyst with experience in software testing and quality assurance, currently building my expertise in test automation and SDET practices.
 
 ### 🛠️ Skills
 
