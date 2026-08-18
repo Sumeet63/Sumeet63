@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sumeet 👋
 
-<!--
-**Sumeet63/Sumeet63** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Quality Engineer | QA Automation | SDET
 
-Here are some ideas to get you started:
+I'm a Software Quality Engineer with experience in software testing and quality assurance, currently building my expertise in test automation and SDET practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+- Java
+- Selenium WebDriver
+- Cucumber
+- TestNG
+- Maven
+- Git & GitHub
+- Jira
+- Zephyr
+
+### 🚀 Currently Learning
+
+- Advanced Selenium
+- Java for Automation
+- BDD Framework Development
+- API Automation
+- CI/CD
+
+### 🎯 Career Goal
+
+Building strong automation frameworks and growing into an SDET role.
+
+### 📫 Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/sumeet-padekar-77610319b/
